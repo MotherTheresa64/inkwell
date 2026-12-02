@@ -3,7 +3,7 @@
 ## Links
 
 - **Live app:** https://inkwell-xq67.onrender.com
-- **Source:** in this folder, also at https://github.com/MotherTheresa64/inkwell
+- **Source:** `inkwell-source.zip` in this folder, also at https://github.com/MotherTheresa64/inkwell
 - **Walkthrough video:** see `VIDEO_URL.txt`
 
 ## Test accounts
@@ -14,7 +14,7 @@ No passwords. Pick one on the sign-in screen: `alice@inkwell.test` (owner), `bob
 
 | Item | File |
 | --- | --- |
-| Source code | `client/` (React + TipTap), `server/` (Express API, database, importers) |
+| Source code | `inkwell-source.zip`: `client/` (React + TipTap), `server/` (Express API, database, importers) |
 | Setup and run instructions | `README.md` |
 | Architecture note | `ARCHITECTURE.md` |
 | AI workflow note | `AI_WORKFLOW.md` <!-- AI-MENTION #3 --> |

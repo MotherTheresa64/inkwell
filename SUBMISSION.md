@@ -4,7 +4,7 @@
 
 - **Live app:** https://inkwell-xq67.onrender.com
 - **Source:** `inkwell-source.zip` in this folder, also at https://github.com/MotherTheresa64/inkwell
-- **Walkthrough video:** see `VIDEO_URL.txt`
+- **Walkthrough video:** https://drive.google.com/file/d/1DGtqwZJb6le_E77d_K9BesVvjf3LkpjN/view?usp=sharing (also in `VIDEO_URL.txt`)
 
 ## Test accounts
 

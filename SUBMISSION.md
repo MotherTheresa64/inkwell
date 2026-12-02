@@ -2,7 +2,7 @@
 
 ## Links
 
-- **Live app:** https://inkwell-REPLACE.onrender.com
+- **Live app:** https://inkwell-xq67.onrender.com
 - **Source:** in this folder, also at https://github.com/MotherTheresa64/inkwell
 - **Walkthrough video:** see `VIDEO_URL.txt`
 

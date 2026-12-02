@@ -2,7 +2,7 @@
 
 A lightweight collaborative document editor: create, format, import and share documents.
 
-**Live app:** https://inkwell-REPLACE.onrender.com (free tier, so the first load after idle can take ~50 seconds)
+**Live app:** https://inkwell-xq67.onrender.com (free tier, so the first load after idle can take ~50 seconds)
 
 ## Try it in 2 minutes
 
